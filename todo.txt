@@ -1,0 +1,12 @@
+category ki entity m usky names ko change jrna h aur usky according admin k dashboard ki books ki entity m category ko b set krna h 
+
+is k liay db m book k attributes k liay cover image ko add krna h 
+
+aur phr is trhan s jab jab admin book ko add krey ga customer ko b wo books show hongi 
+
+is k liay book waly crud m b change ay ga 
+
+sayam s login aur sign up page lena h php verification wala 
+
+usko replace krna h apny waly s 
+
